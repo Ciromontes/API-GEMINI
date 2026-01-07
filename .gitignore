@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.env
+*.log
+
+# Local images output
+images/
+
+# SQLite (optional)
+*.sqlite3
+app.db
