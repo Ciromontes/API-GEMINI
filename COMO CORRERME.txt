@@ -1,0 +1,26 @@
+Desde esta ruta (ya estás bien):
+API-GEMINI
+
+**1) Activar venv (si no estuviera activo)**
+```powershell
+cd D:\CopiaF\IDIOMAS\INGLES\AppLearning\API-GEMINI
+.\.venv\Scripts\Activate.ps1
+```
+
+**2) Correr la app (Flask server)**
+```powershell
+cd D:\CopiaF\IDIOMAS\INGLES\AppLearning\API-GEMINI
+python -m app.server
+```
+(Si ese comando no arranca, dime qué error sale y te digo el comando exacto alternativo.)
+
+**3) Convertir imágenes a WebP (como fue diseñada: a ImgTerminados/VERB.webp)**
+```powershell
+cd D:\CopiaF\IDIOMAS\INGLES\AppLearning\API-GEMINI
+python -m app.optimize_images
+```
+
+**Si quieres forzar que regenere aunque ya existan los WebP**
+```powershell
+cd D:\CopiaF\IDIOMAS\INGLES\AppLearning\API-GEMINI
+python -m app.optimize_images --overwrite
